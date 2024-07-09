@@ -48,7 +48,7 @@ To see the list of available modules, run:
 sudo filebeat modules list
 ```
 
-- Enables the nginx config in the ***/etc/filebeat/modules.d*** directory
+- Enables the nginx config in the ***/etc/filebeat/modules.d*** directory.
 
 ```bash
 sudo filebeat modules enable nginx

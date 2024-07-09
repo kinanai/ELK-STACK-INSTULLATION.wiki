@@ -18,13 +18,13 @@ Package install.
 sudo dpkg -i kibana-8.2.0-amd64.deb
 ```
 
-generate an enrollment token for Kibana.
+Generate an enrollment token for Kibana.
 
 ```bash
 sudo bin/elasticsearch-create-enrollment-token -s kibana
 ```
 
-Run kibana service.
+## Run kibana service
 
 ```bash
 sudo service kibana start
@@ -36,7 +36,7 @@ Check kibana status.
 sudo service kibana status
 ```
 
-For verification code (restart kibana to generate a new code)
+## For verification code (restart kibana to generate a new code)
 
 ```bash
 sudo service kibana restart

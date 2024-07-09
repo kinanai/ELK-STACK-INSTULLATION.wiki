@@ -49,7 +49,7 @@ To see the list of available modules, run:
 sudo metricbeat modules list
 ```
 
-Enables the nginx config in the ***/etc/metricbeat/modules.d*** directory
+Enables the nginx config in the ***/etc/metricbeat/modules.d*** directory.
 
 ```bash
 sudo metricbeat modules enable nginx

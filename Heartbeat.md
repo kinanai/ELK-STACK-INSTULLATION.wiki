@@ -59,7 +59,7 @@ output.elasticsearch:
 
 ### Set up assets
 
-Heartbeat comes with predefined assets for parsing, indexing, and visualizing your data. To load these assets:
+Heartbeat comes with predefined assets for parsing, indexing, and visualizing your data. To load these assets :
 
 ```bash
 sudo heartbeat setup -e

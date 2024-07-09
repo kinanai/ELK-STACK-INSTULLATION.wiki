@@ -8,7 +8,7 @@ sudo apt install nginx
 
 ## Run Nginx as reverse http proxy, to access Kibana on port 8888
 
-Create a configuration file for Nginx
+Create a configuration file for Nginx.
 
 ```bash
 sudo nano /etc/nginx/conf.d/kibana.conf

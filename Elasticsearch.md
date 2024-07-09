@@ -1,6 +1,6 @@
 # Install ELK 8.2.0
 
-Update the list of available packages and their versions before starting
+Update the list of available packages and their versions before starting.
 
 ```bash
 sudo apt update
